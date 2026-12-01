@@ -709,14 +709,16 @@ h2 em {
   }
 
   .hero {
-    height: 76svh;
-    min-height: 520px;
-    max-height: 700px;
-  }
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  aspect-ratio: 3 / 4;
+}
 
   .hero-image {
-    object-position: 58% center;
-  }
+  object-fit: contain;
+  object-position: center;
+}
 
   .hero-shade {
     background: linear-gradient(
@@ -829,13 +831,16 @@ h2 em {
   }
 
   .campaign {
-    height: 570px;
-    min-height: 0;
-  }
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  aspect-ratio: 3 / 4;
+}
 
   .campaign > img {
-    object-position: 58% center;
-  }
+  object-fit: contain;
+  object-position: center;
+}
 
   .campaign-content h2 {
     font-size: 58px;
